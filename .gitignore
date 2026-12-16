@@ -1,0 +1,40 @@
+# Block binaries, signing keys, secrets, and source files from ever being committed to Git.
+# Release APKs must ONLY be uploaded to GitHub Releases (Assets), never committed to the branch.
+
+*.apk
+*.aab
+*.apks
+*.exe
+*.msi
+*.zip
+
+# Signing & Secrets
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+google-services.json
+keystore.properties
+
+# Source & Build Directories (never store source code in this release repo)
+src/
+android/
+electron/
+node_modules/
+dist/
+dist-renderer/
+build/
+release/
+python_bin/
+Jarvis_Vault/
+Automation_Protocols/
+scratch/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
