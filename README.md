@@ -113,5 +113,5 @@ For security policies and reporting guidelines, see [SECURITY.md](SECURITY.md).
 
 ## 📄 License & Ownership
 
-Copyright © 2026 **Inventor Usman & Shahel Gaming (`shahel0416`)**. All rights reserved.  
+Copyright © 2026 **Inventor Shahel Gaming (`shahel0416`)**. All rights reserved.  
 Unauthorized modification, decompilation, reverse engineering, or redistribution of modified binaries is strictly prohibited.
