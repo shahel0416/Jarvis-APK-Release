@@ -30,7 +30,7 @@
 
 ## ✨ Overview
 
-**JARVIS (Just A Rather Very Intelligent System)** is an autonomous, voice-first multimodal AI assistant built for intelligent conversation, visual understanding, spatial intelligence, personal productivity, and mobile device assistance. Created by **Inventor Usman** and maintained by **Shahel Gaming**, JARVIS brings a futuristic glassmorphic Neural Interface and interactive 3D Apex Core directly to Android.
+**JARVIS (Just A Rather Very Intelligent System)** is an autonomous, voice-first multimodal AI assistant built for intelligent conversation, visual understanding, spatial intelligence, personal productivity, and mobile device assistance. Created by **Shahel Gaming**, JARVIS brings a futuristic glassmorphic Neural Interface and interactive 3D Apex Core directly to Android.
 
 > [!IMPORTANT]
 > **Official Release Notice:**  
